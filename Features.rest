@@ -12,7 +12,7 @@ Description
 
 WARNING 1: project abandoned! (I'll come back some day)
 
-WARNING 2: project website is abandoned. [[[!!! http://seta-engine.sf.net/ !!!]]]
+WARNING 2: project website is abandoned. (Added manually by @bads-tm [http://seta-engine.sf.net/] )
 
 Seta Engine Is a set of engines for batch games. 
 
