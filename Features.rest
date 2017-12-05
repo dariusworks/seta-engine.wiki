@@ -1,0 +1,23 @@
+Seta:Gpu series now have save/load system
+Seta:Gpu series are optimized for speed.
+In Seta:Gpu 'A' and 'B' Versions, can handle NPC's and enemy logic.
+Seta:Gpu 'B' can handle per pixel colours.
+Seta:Gpu 'Mini' is a engine for novice users of Seta:Gpu series.
+Seta:Dsp 'Single' Version can handle one music track in loop mode.
+Seta:Dsp 'Dual' Version can handle two music trakcs in loop mode.
+Seta:Gpu 'C', Chombie[-_-] B/W Render based
+Seta:Gpu 'D' Chombie[-_-] Color Render based
+
+Description
+
+WARNING 1: project abandoned! (I'll come back some day)
+
+WARNING 2: project website is abandoned. [[[!!! http://seta-engine.sf.net/ !!!]]]
+
+Seta Engine Is a set of engines for batch games. 
+
+Now you can program with notepad your own games in batch scripts with sound and colours!
+
+Please use the web page of proyect to get a complete list of launched sample games.
+
+Get help and usage guide: https://sourceforge.net/p/seta-engine/wiki/Home/
