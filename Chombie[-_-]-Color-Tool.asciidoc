@@ -7,8 +7,11 @@ A beta stage is found in: 256 to 16 colour with dithers
 Also, I have cct coded in C for more speed.
 
 BDSR processing consist:
-Extract frames from any video (eg.: ffmpeg -i file.avi -pix_fmt bgr8 -vf Scale=iw/14.4:ih/14.4...).
+Extract frames from any video
+(eg.: ffmpeg -i file.avi -pix_fmt bgr8 -vf Scale=iw/14.4:ih/14.4...).
+
 Convert all frames to spr format -> search for pixel data, compare colours and get the nearest, write to file.
+
 Package all spr files to zip or rar compressed executable.
 
 Now, the demo (LickWeed), uses only bg.exe and sprite.exe, from carlos.
