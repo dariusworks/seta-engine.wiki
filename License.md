@@ -8,7 +8,7 @@ Contents of COPYING.TXT:
 
 Any change to included files, you should include COPYING.TXT and short license for each batch file at start of file:
 
-`
+```
 :Seta Engine - A faster and powerful Batch Game Engine.
 :Copyright (C) 2012 - 2014  Honguito98
 :
@@ -30,4 +30,4 @@ Any change to included files, you should include COPYING.TXT and short license f
 :Copyright (C) 20?? <Your username or nick>
 :< Put another copyright notice if is necessary, else delete this line.  >
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-`
+```
