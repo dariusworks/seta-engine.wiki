@@ -40,6 +40,9 @@ SDK's and toolkits
  
 
 Developers:
+
 Project Members:
+
 Honguito98 (admin)
+
 bads.tm @bads-tm (this github)
