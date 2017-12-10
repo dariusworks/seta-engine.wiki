@@ -46,3 +46,13 @@ Project Members:
 Honguito98 (admin)
 
 bads.tm @bads-tm (this github)
+
+```"Seta:Gpu series now have save/load system
+Seta:Gpu series are optimized for speed.
+In Seta:Gpu 'A' and 'B' Versions, can handle NPC's and enemy logic.
+Seta:Gpu 'B' can handle per pixel colours.
+Seta:Gpu 'Mini' is a engine for novice users of Seta:Gpu series.
+Seta:Dsp 'Single' Version can handle one music track in loop mode.
+Seta:Dsp 'Dual' Version can handle two music trakcs in loop mode.
+Seta:Gpu 'C', Chombie[-_-] B/W Render based
+Seta:Gpu 'D' Chombie[-_-] Color Render based"```
